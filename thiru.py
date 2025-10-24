@@ -1,0 +1,8 @@
+open()
+read(),readline(),readlines()
+write(),writelines()
+append()
+file=open("practice.text","r")
+content=f.read()
+print(content)
+f.close()
